@@ -1,4 +1,4 @@
-//addition of two numbers
+//addition of two number
 public class add {
     public static void main(String[] args) {
         int a = 5;
